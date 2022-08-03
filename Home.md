@@ -1,5 +1,8 @@
 Welcome to the Real-Time-Data-Denver wiki!
 
+
+Document things after clarity
+
 Data Engineering and Analytics Project
 
 To Do
